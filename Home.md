@@ -2,7 +2,7 @@
 
 
 
-![](https://github.com/bni1510/APP/blob/main/Pong.PNG)
+![](https://github.com/bni1510/APP/blob/main/Pong1.PNG)
 
 ## Spielregeln
 
